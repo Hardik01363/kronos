@@ -46,9 +46,38 @@ For cross algorithm comparison, the simulation uses the time quantum value that 
 
 ## How to build this project on your local machine
 
+```bash
+git clone https://github.com/Hardik01363/kronos.git
+cd kronos
+make
+./kronos
+```
+
+To remove the compiled binary:
+
+```bash
+make clean
+```
 
 ## Requirements of the build environment for Kronos
 
+- `g++` with **C++17** support (compiled with `-std=c++17 -Wall -Wextra -g`)
+- `make`
+- Standard C++ library only (no external third-party dependencies)
 
 ## Text file format for method 2 input
 
+Method 2 reads whitespace-separated integers directly from the input file in the order `PID`, `Arrival Time`, and `Burst Time` (one process per line, with no header row):
+
+```text
+<PID> <Arrival_Time> <Burst_Time>
+```
+
+Example (`processes.txt`):
+
+```text
+1 0 5
+2 2 3
+3 4 1
+4 6 7
+```
